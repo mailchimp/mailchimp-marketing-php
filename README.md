@@ -6,7 +6,14 @@
 
 # Mailchimp Marketing — PHP
 
-The official PHP client library for the Mailchimp Marketing API
+> [!WARNING]
+> This library is no longer maintained and won't receive updates. Use the new Mailchimp Marketing SDK, `mailchimp/marketing-sdk`, instead. Its source is in [mailchimp/mailchimp-marketing-php-sdk](https://github.com/mailchimp/mailchimp-marketing-php-sdk).
+>
+> ```shell
+> composer require mailchimp/marketing-sdk
+> ```
+>
+> The new SDK has a different API from this library, so moving to it means updating your code. See its [README](https://github.com/mailchimp/mailchimp-marketing-php-sdk#readme) and the [package page](https://packagist.org/packages/mailchimp/marketing-sdk) for usage.
 
 ## Installation
 
