@@ -1,7 +1,8 @@
 {
     "name": "mailchimp/marketing",
-    "version": "3.0.80",
-    "description": "",
+    "version": "3.0.81",
+    "description": "This package has been deprecated. Please migrate to mailchimp/marketing-sdk.",
+    "abandoned": "mailchimp/marketing-sdk",
     "keywords": [
         "swagger",
         "php",
